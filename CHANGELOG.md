@@ -1,3 +1,12 @@
+1.14.5	|	Release date: **30.12.2026**
+============================================
+* New Features and Improvements:
+  - Fix Doctrine Config.
+  - Update Frontend Dependencies.
+  - Add Symfony Messenger Configs.
+  - Improve Messenger Config.
+
+
 1.14.4	|	Release date: **01.10.2026**
 ============================================
 * New Features:
