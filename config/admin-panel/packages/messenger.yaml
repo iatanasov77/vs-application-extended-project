@@ -1,0 +1,23 @@
+framework:
+    messenger:
+        default_bus: doctrine.bus
+        
+        buses:
+            doctrine.bus: ~
+            rabbitmq.bus: ~
+            kafka_topic_demo.bus: ~
+            kafka_topic_test.bus: ~
+        
+        transports:
+            doctrine_bus: '%env(DOCTRINE_TRANSPORT_DSN)%'
+
+        routing:
+            'Vankosoft\ApplicationBundle\Component\ApplicationMonitoring\Message\SampleMessage': doctrine_bus
+
+# when@test:
+#    framework:
+#        messenger:
+#            transports:
+#                # replace with your transport name here (e.g., my_transport: 'in-memory://')
+#                # For more Messenger testing tools, see https://github.com/zenstruck/messenger-test
+#                async: 'in-memory://'
